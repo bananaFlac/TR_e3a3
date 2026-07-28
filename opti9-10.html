@@ -1,197 +1,196 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>プロトタイプ最適化・改良検証 | 課題研究ポータルサイト</title>
-    <meta name="description" content="プロトタイプ最適化と改良検証の記録。発電効率向上のための実験と改善ポイントを紹介します。">
-    <meta property="og:title" content="プロトタイプ最適化・改良検証 | 課題研究ポータルサイト">
-    <meta property="og:description" content="プロトタイプ最適化と改良検証の記録。発電効率向上のための実験と改善ポイントを紹介します。">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="課題研究ポータルサイト">
-    <meta property="og:locale" content="ja_JP">
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:title" content="プロトタイプ最適化・改良検証 | 課題研究ポータルサイト">
-    <meta property="twitter:description" content="プロトタイプ最適化と改良検証の記録。発電効率向上のための実験と改善ポイントを紹介します。">
-    <!-- Tailwind CSSの読み込み (CDN) -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- カスタム設定 (既存のデザインコードと完全一致) -->
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        primary: {
-                            50: '#f0fdf4',
-                            600: '#2563eb', // 知的なブルー
-                            700: '#1d4ed8',
-                        },
-                        secondary: '#475569',
-                    }
-                }
-            }
-        }
-    </script>
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9fc">
+  <title>プロトタイプ最適化・改良検証 | 市川工業 E3A2班</title>
+  <meta name="description" content="プロトタイプの軸ぶれ、摩擦、磁石とコイルの距離、交流出力の活用課題を整理し、整流回路と構造改良を検証した活動記録です。">
+  <link rel="stylesheet" href="css/styles.css?v=20260728">
 </head>
-<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans leading-normal tracking-normal antialiased">
+<body class="record-page">
+  <a class="skip-link" href="#record-content">本文へ移動</a>
 
-    <!-- ナビゲーションバー (トップ・他ページへの動線) -->
-    <header class="bg-white shadow-sm sticky top-0 z-50">
-        <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
-            <a href="index.html" class="font-bold text-lg text-slate-800 flex items-center gap-2">
-                <span class="w-3 h-3 bg-primary-600 rounded-full"></span>
-                課題研究ポータルサイト
-            </a>
-            <nav class="flex gap-4">
-                <a href="#top" class="text-sm font-medium text-slate-600 hover:text-primary-600 transition">トップへ戻る</a>
-                <a href="plan4-5.html" class="text-sm font-medium text-slate-600 hover:text-primary-600 transition">企画・活動記録</a>
-                <span class="text-slate-300">|</span>
-                <span class="text-sm font-semibold text-primary-600">最適化・改良</span>
-            </nav>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="課題研究トップページ">
+        <span class="brand-mark" aria-hidden="true">E3</span>
+        <span class="brand-copy">
+          <strong>課題研究</strong>
+          <small>市川工業高等学校 E3A2班</small>
+        </span>
+      </a>
+      <nav class="record-nav" aria-label="ページナビゲーション">
+        <a href="proto6-7.html"><span aria-hidden="true">←</span> 前の記録</a>
+        <a href="index.html">トップページ</a>
+        <a href="last10-11.html">次の記録 <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-main" id="record-content">
+    <section class="record-hero" aria-labelledby="record-title">
+      <div class="record-hero-inner">
+        <div>
+          <p class="eyebrow">Project record / Optimization</p>
+          <h1 id="record-title">プロトタイプ最適化及び改良</h1>
+          <p class="record-lead">
+            初期モデルの課題を抽出し、素材・構造・配置と整流回路を見直して、
+            より安定した出力へ近づけるプロセスです。
+          </p>
         </div>
-    </header>
+        <aside class="record-phase" aria-label="この記録の位置づけ">
+          <span>PHASE 03</span>
+          <strong>最適化・改良</strong>
+          <p>課題の分析から改良検証へ</p>
+        </aside>
+      </div>
+    </section>
 
-    <!-- メインコンテンツ -->
-    <main class="max-w-3xl mx-auto px-4 py-10">
-        
-        <!-- ページヘッダー -->
-        <div class="border-b border-slate-200 pb-6 mb-10">
-            <div class="flex items-center gap-2 mb-2">
-                <span class="bg-amber-100 text-amber-800 text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Phase 3: Optimization</span>
-            </div>
-            <h1 class="text-3xl font-extrabold text-slate-900 tracking-tight mb-2">プロトタイプ最適化及び改良</h1>
-            <p class="text-slate-600 text-sm">初期モデルの課題を抽出し、素材・構造・配置をブラッシュアップして発電効率を限界まで高めるプロセスです。</p>
+    <div class="record-content">
+      <section class="record-section" aria-labelledby="rectifier-title">
+        <div class="record-section-head">
+          <span class="record-index">June 25</span>
+          <div>
+            <h2 id="rectifier-title">回路の整流化とスマホ充電（目標5V）へのアプローチ</h2>
+            <p>交流出力を活用しやすい直流へ変換し、回転抵抗を減らす構造改良を行いました。</p>
+          </div>
         </div>
 
-        <!-- 記事リスト (タイムライン・ブログ形式) -->
-        <div class="space-y-16">
+        <div class="record-prose">
+          <p>
+            プロトタイプ1号機では<strong>交流（AC）</strong>として電気を出力していましたが、
+            これではLEDの点滅が不安定で、災害時の最大目標である「スマートフォンの充電」に対応できません。
+            そこで、発電機のコイル配置をさらに最適化すると同時に、
+            簡単な<strong>整流回路（ダイオードブリッジ）</strong>を実装することに決定しました。
+          </p>
+          <p>
+            これにより、交流電力をより安定した直流電力（DC）へ変換することに成功しました。
+            さらに、ローター（回転軸）の摩擦抵抗を減らすために、軸受け部分へ身近な廃材の
+            キャップをガイドとして装着し、回転効率の向上を図りました。
+          </p>
 
-            <!-- 記事2: 改良第2弾（さらなる最適化と出力安定化） -->
-            <article class="prose prose-slate max-w-none">
-                <div class="flex items-center gap-3 mb-3 text-sm text-slate-500">
-                    <span class="bg-emerald-50 text-emerald-700 font-semibold px-2.5 py-0.5 rounded-full text-xs">検証完了</span>
-                    <time datetime="2026-06-25">2026年6月25日</time>
-                </div>
-                
-                <h2 class="text-2xl font-bold text-slate-900 mb-4">回路の整流化とスマホ充電（目標5V）へのアプローチ</h2>
-                
-                <!-- 文字主体の記述 -->
-                <div class="text-slate-700 space-y-4 leading-relaxed mb-6">
-                    <p>
-                        プロトタイプ1号機では「交流（AC）」として電気を出力していましたが、これではLEDの点滅が不安定で、災害時の最大目標である「スマートフォンの充電」に対応できません。そこで今回は、発電機のコイルの配置をさらに最適化すると同時に、簡単な<strong>「整流回路（ダイオードブリッジ）」</strong>を実装することに決定しました。
-                    </p>
-                    <p>
-                        これにより、交流電力をより安定した直流電力（DC）へ変換することに成功しました。さらに、ローター（回転軸）の摩擦抵抗を減らすために、軸受け部分に身近な廃材のキャップをガイドとして装着。回転効率の向上を図りました。
-                    </p>
-                    <h3 class="text-lg font-bold text-slate-800 mt-6 mb-2">💡 主な最適化ポイント：</h3>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-600 text-sm">
-                        <li><strong>軸受けの滑り性向上：</strong> ペットボトルキャップの内側に摩擦を低減する加工を施し、少ない力での高速回転を可能に。</li>
-                        <li><strong>ダイオードによる整流化：</strong> 交流から直流への変換回路を、はんだ付けを用いずブレッドボード上で簡易的に再現。</li>
-                        <li><strong>磁力線の集中：</strong> コイルの芯（コア）に、より透磁率の高い鉄心（身近なボルト・ナット等）を追加し、コイル内を通る磁束密度を大幅に向上。</li>
-                    </ul>
-                </div>
-
-                <!-- 比較画像エリア（Before / After などの画像配置を想定） -->
-                <div class="my-6">
-                    <p class="text-xs text-slate-500 mb-2 text-center">◆ 改良前と改良後の構造比較</p>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                        <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-slate-200">
-                            <div class="aspect-video bg-slate-100 flex items-center justify-center text-slate-400 border-b border-slate-100 text-sm">
-                                [ 改良前：手回しが重く、出力が不安定な初期モデル ]
-                            </div>
-                            <div class="p-3">
-                                <span class="text-xs font-bold text-slate-400">Before (プロトタイプ1号)</span>
-                                <p class="text-xs text-slate-600 mt-1">摩擦が大きくブレがあり、最大出力電圧は約1.5V止まり。</p>
-                            </div>
-                        </div>
-                        <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-slate-200">
-                            <div class="aspect-video bg-slate-100 flex items-center justify-center text-slate-400 border-b border-slate-100 text-sm">
-                                [ 改良後：軸受け強化＋整流回路追加済みのモデル ]
-                            </div>
-                            <div class="p-3">
-                                <span class="text-xs font-bold text-emerald-600">After (改良プロトタイプ)</span>
-                                <p class="text-xs text-slate-600 mt-1">回転が劇的にスムーズになり、出力電圧は3.8Vを安定して記録。</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+          <div class="record-grid">
+            <article class="record-card">
+              <p class="record-card-label">軸受け</p>
+              <h3>滑り性の向上</h3>
+              <p>ペットボトルキャップの内側に摩擦を低減する加工を施し、少ない力での高速回転を可能にしました。</p>
             </article>
-
-
-            <!-- 記事1: 改良第1弾（初期の課題抽出とアプローチ検討） -->
-            <article class="prose prose-slate max-w-none pt-12 border-t border-slate-200">
-                <div class="flex items-center gap-3 mb-3 text-sm text-slate-500">
-                    <span class="bg-amber-50 text-amber-700 font-semibold px-2.5 py-0.5 rounded-full text-xs">課題解決アプローチ</span>
-                    <time datetime="2026-06-17">2026年6月17日</time>
-                </div>
-                
-                <h2 class="text-2xl font-bold text-slate-900 mb-4">初期プロトタイプ稼働における「課題」の抽出と改良ロードマップ</h2>
-                
-                <!-- 文字主体の記述 -->
-                <div class="text-slate-700 space-y-4 leading-relaxed mb-6">
-                    <p>
-                        前回の検証実験で製作した「プロトタイプ1号機」を実際に回し、様々な数値を測定した結果、いくつかの重大なボトルネックが浮き彫りになりました。班全員でその問題点についてブレインストーミングを行い、改善策を検討しました。
-                    </p>
-                    
-                    <!-- 課題と対策のテーブル -->
-                    <div class="overflow-x-auto my-6">
-                        <table class="min-w-full divide-y divide-slate-200 text-sm">
-                            <thead class="bg-slate-100">
-                                <tr>
-                                    <th class="px-4 py-2 text-left font-bold text-slate-700">発見された課題</th>
-                                    <th class="px-4 py-2 text-left font-bold text-slate-700">考えられる原因</th>
-                                    <th class="px-4 py-2 text-left font-bold text-slate-700">改良のためのアプローチ</th>
-                                </tr>
-                            </thead>
-                            <tbody class="divide-y divide-slate-200 text-slate-600">
-                                <tr>
-                                    <td class="px-4 py-3 font-semibold text-slate-800">回転時に軸がぶれる</td>
-                                    <td class="px-4 py-3">軸を通すペットボトルの穴が緩い</td>
-                                    <td class="px-4 py-3">キャップを利用したダブルガイド構造にする</td>
-                                </tr>
-                                <tr>
-                                    <td class="px-4 py-3 font-semibold text-slate-800">一定の電圧を超えない</td>
-                                    <td class="px-4 py-3">磁石とコイルの距離が離れすぎている</td>
-                                    <td class="px-4 py-3">ローターギリギリまでコイルを近づけ、固定する</td>
-                                </tr>
-                                <tr>
-                                    <td class="px-4 py-3 font-semibold text-slate-800">発電した電気が活用しにくい</td>
-                                    <td class="px-4 py-3">交流波形であり極性が常に反転するため</td>
-                                    <td class="px-4 py-3">ダイオードを組み合わせて直流へ変換する</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-
-                    <p>
-                        この分析に基づき、単に「回る」だけではない「効率的で実用的な発電機」に向けた改良ロードマップを策定しました。次回はいよいよ、これらの課題解決策をすべて反映した「完成版プロトタイプ」の動作実験と、最終的なデータ計測を行います。
-                    </p>
-                </div>
-
-                <!-- 検討風景の動画または図面添付エリア -->
-                <div class="my-6">
-                    <div class="bg-slate-100 rounded-lg overflow-hidden aspect-video w-full max-w-2xl mx-auto border-2 border-dashed border-slate-300 flex flex-col items-center justify-center text-slate-400">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mb-2 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
-                        </svg>
-                        <span class="text-sm">[ 改良設計図のスキャン・ディスカッション中のホワイトボード写真 ]</span>
-                    </div>
-                </div>
+            <article class="record-card">
+              <p class="record-card-label">回路</p>
+              <h3>ダイオードによる整流化</h3>
+              <p>交流から直流への変換回路を、はんだ付けを用いずブレッドボード上で簡易的に再現しました。</p>
             </article>
+            <article class="record-card">
+              <p class="record-card-label">磁気回路</p>
+              <h3>磁力線の集中</h3>
+              <p>コイルの芯に、より透磁率の高い鉄心として身近なボルト・ナットなどを追加し、磁束密度の向上を図りました。</p>
+            </article>
+            <article class="record-card">
+              <p class="record-card-label">目標</p>
+              <h3>スマートフォン充電へ</h3>
+              <p>安定した5V出力を目標に、直流化と電圧安定化の構成を検討しています。</p>
+            </article>
+          </div>
 
+          <div class="record-comparison" aria-label="改良前後の記録">
+            <article>
+              <span>BEFORE / プロトタイプ1号</span>
+              <h3>摩擦が大きく、軸にぶれ</h3>
+              <strong>約1.5V</strong>
+              <p>手回しが重く、最大出力電圧はこの値にとどまりました。</p>
+            </article>
+            <article>
+              <span>AFTER / 改良プロトタイプ</span>
+              <h3>軸受け強化＋整流回路</h3>
+              <strong>3.8V</strong>
+              <p>回転が滑らかになり、出力電圧を安定して記録しました。</p>
+            </article>
+          </div>
+
+          <div class="record-highlight">
+            <h3>比較条件について</h3>
+            <p>
+              掲載記録には回転数・負荷・測定回数がないため、1.5Vと3.8Vは当時の記録値として掲載しています。
+              効果を定量的に確定するには、条件を統一した再測定が必要です。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="record-section" aria-labelledby="bottleneck-title">
+        <div class="record-section-head">
+          <span class="record-index">June 17</span>
+          <div>
+            <h2 id="bottleneck-title">初期プロトタイプの課題抽出と改良ロードマップ</h2>
+            <p>動作実験からボトルネックを整理し、原因と改善方法を対応させました。</p>
+          </div>
         </div>
 
-    </main>
-
-    <!-- フッター -->
-    <footer class="bg-white border-t border-slate-200 py-8 mt-20">
-        <div class="max-w-4xl mx-auto px-4 text-center text-slate-500 text-sm">
-            <p>© 2026 市川工業E3A2班</p>
+        <div class="record-prose">
+          <p>
+            前回の検証実験で製作した「プロトタイプ1号機」を実際に回し、さまざまな数値を測定した結果、
+            いくつかの重大なボトルネックが浮き彫りになりました。班全員で問題点について
+            ブレインストーミングを行い、改善策を検討しました。
+          </p>
         </div>
-    </footer>
 
-    <script src="js/scripts.js"></script>
+        <div class="record-table-wrap" tabindex="0" role="region" aria-label="発見した課題、原因、改良方法の一覧。横に長い場合はスクロールできます">
+          <table class="record-table">
+            <thead>
+              <tr>
+                <th scope="col">発見された課題</th>
+                <th scope="col">考えられる原因</th>
+                <th scope="col">改良のためのアプローチ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">回転時に軸がぶれる</th>
+                <td>軸を通すペットボトルの穴が緩い</td>
+                <td>キャップを利用したダブルガイド構造にする</td>
+              </tr>
+              <tr>
+                <th scope="row">一定の電圧を超えない</th>
+                <td>磁石とコイルの距離が離れすぎている</td>
+                <td>ローターぎりぎりまでコイルを近づけ、固定する</td>
+              </tr>
+              <tr>
+                <th scope="row">発電した電気が活用しにくい</th>
+                <td>交流波形であり極性が常に反転するため</td>
+                <td>ダイオードを組み合わせて直流へ変換する</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="record-prose">
+          <p>
+            この分析に基づき、単に「回る」だけではない<strong>「効率的で実用的な発電機」</strong>に
+            向けた改良ロードマップを策定しました。次回は、これらの課題解決策を反映した
+            「完成版プロトタイプ」の動作実験と、最終的なデータ計測を行います。
+          </p>
+          <div class="record-placeholder" role="note">
+            改良設計図のスキャン・ディスカッション中のホワイトボード写真は現在未掲載です。
+          </div>
+        </div>
+      </section>
+
+      <nav class="record-actions" aria-label="活動記録間の移動">
+        <a href="proto6-7.html"><span aria-hidden="true">←</span> プロトタイプ開発の記録へ</a>
+        <a href="last10-11.html">最終報告の記録へ <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-inner footer-inner">
+      <div>
+        <strong>課題研究 活動記録</strong>
+        <p>千葉県立市川工業高等学校 電気科3年A組2班</p>
+      </div>
+      <p>© 2026 市川工業 E3A2班</p>
+    </div>
+  </footer>
 </body>
 </html>

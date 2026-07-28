@@ -1,117 +1,149 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>企画検討・活動記録 | 課題研究ポータルサイト</title>
-    <meta name="description" content="プロトタイプ開発と実証実験の活動記録。試作・測定・分析の進捗を記録しています。">
-    <meta property="og:title" content="プロトタイプ開発＆実証実験・活動記録 | 課題研究ポータルサイト">
-    <meta property="og:description" content="プロトタイプ開発と実証実験の活動記録。試作・測定・分析の進捗を記録しています。">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="課題研究ポータルサイト">
-    <meta property="og:locale" content="ja_JP">
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:title" content="プロトタイプ開発＆実証実験・活動記録 | 課題研究ポータルサイト">
-    <meta property="twitter:description" content="プロトタイプ開発と実証実験の活動記録。試作・測定・分析の進捗を記録しています。">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        primary: {
-                            50: '#f0fdf4',
-                            600: '#2563eb', // 知的なブルー
-                            700: '#1d4ed8',
-                        },
-                        secondary: '#475569',
-                    }
-                }
-            }
-        }
-    </script>
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9fc">
+  <title>プロトタイプ開発・実証実験 | 市川工業 E3A2班</title>
+  <meta name="description" content="プロトタイプの基本構造、部品選定、手回しでの初期測定と、課題研究テーマを決定した過程の活動記録です。">
+  <link rel="stylesheet" href="css/styles.css?v=20260728">
 </head>
-<body id="top" class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans leading-normal tracking-normal antialiased">
+<body class="record-page">
+  <a class="skip-link" href="#record-content">本文へ移動</a>
 
-    <header class="bg-white shadow-sm sticky top-0 z-50">
-        <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
-            <a href="index.html" class="font-bold text-lg text-slate-800 flex items-center gap-2">
-                <span class="w-3 h-3 bg-primary-600 rounded-full"></span>
-                課題研究ポータルサイト
-            </a>
-            <nav class="flex gap-4">
-                <a href="#top" class="text-sm font-medium text-slate-600 hover:text-primary-600 transition">トップへ戻る</a>
-            </nav>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="課題研究トップページ">
+        <span class="brand-mark" aria-hidden="true">E3</span>
+        <span class="brand-copy">
+          <strong>課題研究</strong>
+          <small>市川工業高等学校 E3A2班</small>
+        </span>
+      </a>
+      <nav class="record-nav" aria-label="ページナビゲーション">
+        <a href="plan4-5.html"><span aria-hidden="true">←</span> 前の記録</a>
+        <a href="index.html">トップページ</a>
+        <a href="opti9-10.html">次の記録 <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-main" id="record-content">
+    <section class="record-hero" aria-labelledby="record-title">
+      <div class="record-hero-inner">
+        <div>
+          <p class="eyebrow">Project record / June–July</p>
+          <h1 id="record-title">プロトタイプ開発＆実証実験</h1>
+          <p class="record-lead">
+            部品の役割と基本構造を決め、手回しによる試作と初期測定を行った記録です。
+          </p>
         </div>
-    </header>
+        <aside class="record-phase" aria-label="この記録の位置づけ">
+          <span>PHASE 02</span>
+          <strong>試作・初期測定</strong>
+          <p>2026年6月10日</p>
+        </aside>
+      </div>
+    </section>
 
-    <main class="max-w-3xl mx-auto px-4 py-10">
-        
-        <div class="border-b border-slate-200 pb-6 mb-10">
-            <h1 class="text-3xl font-extrabold text-slate-900 tracking-tight mb-2">プロトタイプ開発＆実証実験・活動記録</h1>
-            <p class="text-slate-600 text-sm">研究テーマ決定からプロトタイプ製作、実験測定にいたる班の検討プロセスを記録しています。</p>
+    <div class="record-content">
+      <section class="record-section" aria-labelledby="prototype-record-title">
+        <div class="record-section-head">
+          <span class="record-index">June 10</span>
+          <div>
+            <h2 id="prototype-record-title">プロトタイプの試作、および発電効率の初期数値測定</h2>
+            <p>構造と部品の組み合わせを検討し、テスターを使って出力の変化を観察しました。</p>
+          </div>
         </div>
 
-        <div class="space-y-16">
+        <div class="record-prose">
+          <p>
+            プロトタイプの製作にあたり、使用すべき部品の選定と、それらをどのように組み合わせるかという
+            基本構造（方式）を検討しました。
+          </p>
+          <p>
+            実際の製作においては、部品ごとの役割や留意点を明確にした上で実装（組み立て）を行い、
+            検証実験によって発電データの数値を測定しました。
+          </p>
+          <p>
+            今回は手回しによる回転方式を採用し、コイルの巻き数や磁石の配置を変えることで、
+            出力電圧にどのような変化が現れるかをテスターを用いて計測しています。
+          </p>
 
-            <article class="prose prose-slate max-w-none">
-                <div class="flex items-center gap-3 mb-3 text-sm text-slate-500">
-                    <span class="bg-primary-50 text-primary-600 font-semibold px-2.5 py-0.5 rounded-full text-xs">フェーズ2: 実験</span>
-                    <time datetime="2026-06-10">2026年6月10日</time>
-                </div>
-                
-                <h2 class="text-2xl font-bold text-slate-900 mb-4">プロトタイプの試作、および発電効率の初期数値測定</h2>
-                
-                <div class="text-slate-700 space-y-4 leading-relaxed mb-6">
-                    <p>
-                        プロトタイプの製作にあたり、使用すべき部品の選定と、それらをどのように組み合わせるかという基本構造（方式）を検討しました。
-                        実際の製作においては、部品ごとの役割や留意点を明確にした上で実装（組み立て）を行い、検証実験によって発電データの数値を測定しました。
-                    </p>
-                    <p>
-                        今回は手回しによる回転方式を採用し、コイルの巻き数や磁石の配置を変えることで、出力電圧にどのような変化が現れるかをテスターを用いて計測しています。
-                    </p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
-                    <div class="bg-slate-200 rounded-lg overflow-hidden aspect-video relative group">
-                        <div class="absolute inset-0 flex items-center justify-center text-slate-400 bg-slate-100 text-sm border-2 border-dashed border-slate-300 rounded-lg">
-                            [ 実験中の写真・プロトタイプの画像 ]
-                        </div>
-                    </div>
-                    <div class="bg-slate-200 rounded-lg overflow-hidden aspect-video relative group">
-                        <div class="absolute inset-0 flex items-center justify-center text-slate-400 bg-slate-100 text-sm border-2 border-dashed border-slate-300 rounded-lg">
-                            [ テスターの測定数値の画像 ]
-                        </div>
-                    </div>
-                </div>
+          <div class="record-grid">
+            <article class="record-card">
+              <p class="record-card-label">制作</p>
+              <h3>部品の役割を整理して組み立てる</h3>
+              <p>基本構造を先に決め、各部品の役割と実装時の注意点を明確にしました。</p>
             </article>
+            <article class="record-card">
+              <p class="record-card-label">測定</p>
+              <h3>巻き数・磁石配置と電圧の関係を見る</h3>
+              <p>条件を変えながらテスターで測定し、出力電圧の変化を確認しました。</p>
+            </article>
+          </div>
 
+          <div class="record-placeholder" role="note">
+            実験中の写真・プロトタイプ画像は現在未掲載です。
+          </div>
+          <div class="record-placeholder" role="note">
+            テスターの測定数値画像は現在未掲載です。
+          </div>
 
-            <article class="prose prose-slate max-w-none pt-12 border-t border-slate-200">
-                <div class="flex items-center gap-3 mb-3 text-sm text-slate-500">
-                    <span class="bg-slate-100 text-slate-600 font-semibold px-2.5 py-0.5 rounded-full text-xs">フェーズ1: 企画</span>
-                    <time datetime="2026-05-27">2026年5月27日</time>
-                </div>
-                
-                <h2 class="text-2xl font-bold text-slate-900 mb-4">ブレインストーミングによるテーマ決定と研究の方向性</h2>
-                
-                <div class="text-slate-700 space-y-4 leading-relaxed mb-6">
-                    <p>
-                        課題研究の授業内において、班員によるブレインストーミングを行い、本研究テーマを決定しました。
-                        その後、具体的な製作・検証に向け、どのようなアプローチで研究を進めるべきか、その方向性についてディスカッションを重ねて計画を具体化しました。
-                    </p>
-                    <p>
-                        特に「災害時における身近な素材の定義」について議論が白熱し、調達が容易なペットボトルや100円ショップの磁石をベースにする方針が固まりました。
-                    </p>
-                </div>
+          <div class="record-highlight">
+            <h3>現在の記録範囲</h3>
+            <p>
+              このページには具体的な初期測定値が記載されていないため、数値を推測せず、
+              実施した条件と測定方針のみを掲載しています。
+            </p>
+          </div>
+        </div>
+      </section>
 
-                <div class="my-6">
-                    <div class="bg-slate-100 rounded-lg overflow-hidden aspect-video w-full max-w-2xl mx-auto border-2 border-dashed border-slate-300 flex flex-col items-center justify-center text-slate-400">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mb-2 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132
+      <section class="record-section" aria-labelledby="brainstorm-title">
+        <div class="record-section-head">
+          <span class="record-index">May 27</span>
+          <div>
+            <h2 id="brainstorm-title">ブレインストーミングによるテーマ決定と研究の方向性</h2>
+            <p>班内で研究の対象と「身近な素材」の定義を話し合い、計画を具体化しました。</p>
+          </div>
+        </div>
 
-    <script src="js/scripts.js"></script>
+        <div class="record-prose">
+          <p>
+            課題研究の授業内において、班員によるブレインストーミングを行い、本研究テーマを決定しました。
+            その後、具体的な製作・検証に向け、どのようなアプローチで研究を進めるべきか、
+            その方向性についてディスカッションを重ねて計画を具体化しました。
+          </p>
+          <p>
+            特に<strong>「災害時における身近な素材の定義」</strong>について議論が白熱し、
+            調達が容易なペットボトルや100円ショップの磁石をベースにする方針が固まりました。
+          </p>
+          <div class="record-note">
+            <h3>決定した方向性</h3>
+            <p>
+              特別な材料だけに頼らず、入手しやすい素材を使いながら、構造・回転・出力の関係を
+              検証できる研究として進めます。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <nav class="record-actions" aria-label="活動記録間の移動">
+        <a href="plan4-5.html"><span aria-hidden="true">←</span> 企画検討の記録へ</a>
+        <a href="opti9-10.html">最適化・改良の記録へ <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-inner footer-inner">
+      <div>
+        <strong>課題研究 活動記録</strong>
+        <p>千葉県立市川工業高等学校 電気科3年A組2班</p>
+      </div>
+      <p>© 2026 市川工業 E3A2班</p>
+    </div>
+  </footer>
 </body>
 </html>

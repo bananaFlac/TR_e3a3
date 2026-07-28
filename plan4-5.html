@@ -1,249 +1,287 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>企画検討・活動記録 | 課題研究ポータルサイト</title>
-    <meta name="description" content="企画検討と活動記録。研究テーマ決定から実験計画までのプロセスを記録しています。">
-    <meta property="og:title" content="企画検討・活動記録 | 課題研究ポータルサイト">
-    <meta property="og:description" content="企画検討と活動記録。研究テーマ決定から実験計画までのプロセスを記録しています。">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="課題研究ポータルサイト">
-    <meta property="og:locale" content="ja_JP">
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:title" content="企画検討・活動記録 | 課題研究ポータルサイト">
-    <meta property="twitter:description" content="企画検討と活動記録。研究テーマ決定から実験計画までのプロセスを記録しています。">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        primary: {
-                            50: '#f0fdf4',
-                            600: '#2563eb', // 知的なブルー
-                            700: '#1d4ed8',
-                        },
-                        secondary: '#475569',
-                    }
-                }
-            }
-        }
-    </script>
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9fc">
+  <title>企画検討・活動記録 | 市川工業 E3A2班</title>
+  <meta name="description" content="発破器案から自転車とハブダイナモによる交流発電研究へ至った企画検討と、ダイナモ選定・自転車発電実験・固定台製作の記録です。">
+  <link rel="stylesheet" href="css/styles.css?v=20260728">
 </head>
-<body id="top" class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans leading-normal tracking-normal antialiased no-save-img">
+<body class="record-page">
+  <a class="skip-link" href="#record-content">本文へ移動</a>
 
-    <header class="bg-white shadow-sm sticky top-0 z-50">
-        <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
-            <a href="index.html" class="font-bold text-lg text-slate-800 flex items-center gap-2">
-                <span class="w-3 h-3 bg-primary-600 rounded-full"></span>
-                課題研究ポータルサイト
-            </a>
-            <nav class="flex gap-4">
-                <a href="#top" class="text-sm font-medium text-slate-600 hover:text-primary-600 transition">トップへ戻る</a>
-            </nav>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="課題研究トップページ">
+        <span class="brand-mark" aria-hidden="true">E3</span>
+        <span class="brand-copy">
+          <strong>課題研究</strong>
+          <small>市川工業高等学校 E3A2班</small>
+        </span>
+      </a>
+      <nav class="record-nav" aria-label="ページナビゲーション">
+        <a href="index.html">トップページ</a>
+        <a href="proto6-7.html">次の記録へ <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-main" id="record-content">
+    <section class="record-hero" aria-labelledby="record-title">
+      <div class="record-hero-inner">
+        <div>
+          <p class="eyebrow">Project record / April–May</p>
+          <h1 id="record-title">企画検討・活動記録</h1>
+          <p class="record-lead">
+            研究テーマの決定からダイナモの比較、自転車での発電実験、
+            安全な固定台の製作に至るまでの検討プロセスです。
+          </p>
         </div>
-    </header>
+        <aside class="record-phase" aria-label="この記録の位置づけ">
+          <span>PHASE 01–02</span>
+          <strong>テーマ選定・初期実験</strong>
+          <p>発電方式を決め、実機で可能性を確認</p>
+        </aside>
+      </div>
+    </section>
 
-    <main class="max-w-3xl mx-auto px-4 py-10">
-        
-        <div class="border-b border-slate-200 pb-6 mb-10">
-            <h1 class="text-3xl font-extrabold text-slate-900 tracking-tight mb-2">企画検討・活動記録</h1>
-            <p class="text-slate-600 text-sm">研究テーマ決定からプロトタイプ製作、実験測定にいたる班の検討プロセスを記録しています。</p>
+    <div class="record-content">
+      <section class="record-section" aria-labelledby="theme-title">
+        <div class="record-section-head">
+          <span class="record-index">Phase 01</span>
+          <div>
+            <h2 id="theme-title">発破器から「自転車ハブダイナモを用いた三相交流」へ</h2>
+            <p>ブレインストーミングを通じて、研究として検証でき、社会にも役立つテーマへ絞り込みました。</p>
+          </div>
         </div>
 
-        <!-- 記事リスト (タイムライン・ブログ形式) -->
-        <div class="space-y-16">
+        <div class="record-prose">
+          <p>
+            私たちの班では、課題研究のテーマ決定にあたり、まず授業内において班員全員での
+            ブレインストーミングを実施しました。
+          </p>
+          <p>
+            最初のアイデア出しでは、強いエネルギーを瞬間的に生み出す
+            <strong>「発破器」</strong>の製作案が立案されました。しかし、「なぜその構造にするのか」
+            「どのように効率を高めるか」といった学術的なアプローチについて議論を深めるうち、
+            研究として深く掘り下げるための内容（検証要素）が乏しいという重大な課題に直面し、
+            一度計画をリセットすることにしました。
+          </p>
 
-            <!-- 記事1：テーマ決定と方向性のディスカッション -->
-            <article class="prose prose-slate max-w-none scroll-mt-header">
-                <div class="flex items-center gap-3 mb-3 text-sm text-slate-500">
-                    <span class="bg-slate-100 text-slate-600 font-semibold px-2.5 py-0.5 rounded-full text-xs">フェーズ1: テーマ選定</span>
-                </div>
-                
-                <h2 class="text-2xl font-bold text-slate-900 mb-4">ブレインストーミング：発破器から「自転車ハブダイナモを用いた三相交流」への転換</h2>
-                
-                <!-- 文字主体の記述 -->
-                <div class="text-slate-700 space-y-4 leading-relaxed mb-6">
-                    <p>
-                        私たちの班では、課題研究のテーマ決定にあたり、まず授業内において班員全員でのブレインストーミングを実施しました。
-                    </p>
-                    <p>
-                        最初のアイデア出しでは、強いエネルギーを瞬間的に生み出す<strong>「発破器」</strong>の製作案が立案されました。しかし、「なぜその構造にするのか」「どのように効率を高めるか」といった学術的なアプローチについて議論を深めるうち、研究として深く掘り下げるための内容（検証要素）が乏しいという重大な課題に直面し、一度計画をリセットすることにしました。
-                    </p>
+          <figure class="record-figure">
+            <img
+              src="images/happaki.jpg"
+              width="250"
+              height="205"
+              loading="lazy"
+              decoding="async"
+              alt="初期案で参考にした、二人の作業者が発破器を操作する古い資料画像"
+            >
+            <figcaption>
+              初期に想定していた発破器のイメージ。
+              出典：<a href="https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8A%E3%83%9E%E3%82%A4%E3%83%88%E3%83%BB%E3%83%97%E3%83%A9%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC" target="_blank" rel="noopener noreferrer">Wikipedia（新しいタブで開きます）</a>
+            </figcaption>
+          </figure>
 
-                    <!-- 追加画像（出典付き） -->
-                    <div class="my-6 flex justify-center">
-                        <figure class="w-full max-w-2xl overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
-                            <img src="images/happaki.jpg" alt="発破器のイメージ画像" class="no-save-img w-full h-auto max-h-[320px] object-contain bg-slate-50">
-                            <figcaption class="px-3 py-2 text-xs text-slate-500 text-center">
-                                想定していた発破器のイメージ（出典：
-                                <a href="https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8A%E3%83%9E%E3%82%A4%E3%83%88%E3%83%BB%E3%83%97%E3%83%A9%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC"
-                                   class="text-primary-600 hover:underline"
-                                   target="_blank"
-                                   rel="noopener noreferrer">wikipedia</a>
-                                ）
-                            </figcaption>
-                        </figure>
-                    </div>
+          <div class="record-note">
+            <h3>現実的な課題解決と「余った自転車」の活用</h3>
+            <p>
+              議論の視点を「単に電気を作る」ことから、
+              <strong>「発電機から住宅（消費場所）までの送電・活用過程をミニチュアサイズで再現する」</strong>
+              という、より社会インフラに近いシステムの研究へとシフトさせました。
+              班員から「使わずに余っている自転車がある」という具体的なアイデアが上がり、
+              「自転車による三相交流発電の再現」に挑むことが決定しました。
+            </p>
+          </div>
 
-                    <h3 class="text-lg font-bold text-slate-800 mt-6 mb-2">💡 現実的な課題解決と「余った自転車」の活用</h3>
-                    <p>
-                        そこで、議論の視点を「単に電気を作る」ことから<strong>「発電機から住宅（消費場所）までの送電・活用過程をミニチュアサイズで再現する」</strong>という、より社会インフラに近いシステムの研究へとシフトさせました。
-                        その際、班員から「使わずに余っている自転車がある」という具体的なアイデアが上がり、これを用いた<strong>「自転車による三相交流発電の再現」</strong>に挑むことが決定しました。
-                    </p>
+          <h3>「自作」から「ハブダイナモの採用」への設計変更</h3>
+          <p>
+            当初の設計案では、コイルと磁石を自分たちで巻き、発電機自体のフルスクラッチ（自作）を
+            行う予定でした。しかし、限られた活動期間内での「設計の緻密さ」「作成の複雑さ」
+            「失敗リスク」を徹底的にディスカッションした結果、発電機そのものを作るのではなく、
+            身近に存在する非常に優秀な交流発電機である<strong>「自転車のハブダイナモ」</strong>を
+            そのまま採用する方針へ切り替えました。
+          </p>
+          <p>
+            ハブダイナモが内部に交流発電の仕組みを備えているため、研究の焦点を
+            「発電機内部の微細な調整」から「送電・活用システムとしての効率化」に
+            集中させるための合理的な判断でした。
+          </p>
 
-                    <h3 class="text-lg font-bold text-slate-800 mt-6 mb-2">⚙️ 「自作」から「ハブダイナモの採用」への設計変更</h3>
-                    <p>
-                        当初の設計案では、コイルと磁石を自分たちで巻き、発電機自体のフルスクラッチ（自作）を行う予定でした。しかし、限られた活動期間内での「設計の緻密さ」「作成の複雑さ」「失敗リスク」を徹底的にディスカッションした結果、発電機そのものを作るのではなく、身近に存在する非常に優秀な交流発電機である<strong>「自転車のハブダイナモ」</strong>をそのまま採用する方針へ切り替えました。これは、ハブダイナモが内部に交流発電の仕組みを綺麗に備えているため、研究の焦点を「発電機内部の微細な調整」から「送電・活用システムとしての効率化」に集中させるための合理的な判断でした。
-                    </p>
+          <h3>社会に役立つ要素との紐づけ：災害時の活用</h3>
+          <p>
+            このテーマを学術的な研究にとどめず、より社会貢献性の高い要素と紐づけたいと考え、
+            最終的な研究の主軸を<strong>「災害時に役立つ身近なものを使った効率的な交流発電機
+            および送電システムの検証」</strong>として策定しました。
+          </p>
+          <p>
+            実験を進めるにあたっては、最初から難易度の高い三相交流に挑むのではなく、
+            まずは<strong>「単相交流発電」の再現と評価から段階的にアプローチする</strong>という
+            手順を設定し、班全員の共通認識としました。
+          </p>
 
-                    <h3 class="text-lg font-bold text-slate-800 mt-6 mb-2">🌍 社会に役立つ要素との紐づけ：災害時の活用</h3>
-                    <p>
-                        このテーマを学術的な研究にとどめず、より社会貢献性の高い要素と紐づけたいと考え、最終的な研究の主軸を<strong>「災害時に役立つ身近なものを使った効率的な交流発電機および送電システムの検証」</strong>として策定しました。
-                    </p>
-                    <p>
-                        実験を進めるにあたっては、最初から難易度の高い三相交流に挑むのではなく、まずは<strong>「単相交流発電」の再現と評価から段階的にアプローチする</strong>というクリアな手順を設定し、班全員の共通認識としました。
-                    </p>
-                </div>
-
-                <!-- ディスカッションの様子を想起させる図 -->
-                <div class="my-6">
-                    <div class="bg-slate-100 p-4 rounded-xl border border-slate-200">
-                        <p class="text-sm font-semibold text-slate-700 mb-3">■ 私たちの班のテーマ変遷・アプローチロードマップ</p>
-                        <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-center">
-                            <div class="bg-red-50 text-red-700 p-3 rounded-lg border border-red-100 flex-1 w-full">
-                                <span class="text-xs font-bold block mb-1">【初期案】</span>
-                                <span class="font-bold text-sm">発破器の作成</span>
-                                <p class="text-xs mt-1 text-slate-500">掘り下げる検証内容が少なく断念</p>
-                            </div>
-                            <div class="text-slate-400 hidden md:block">➔</div>
-                            <div class="bg-amber-50 text-amber-800 p-3 rounded-lg border border-amber-100 flex-1 w-full">
-                                <span class="text-xs font-bold block mb-1">【検討期】</span>
-                                <span class="font-bold text-sm">発電機自体の自作</span>
-                                <p class="text-xs mt-1 text-slate-500">期間と作製プロセスの複雑さから見直し</p>
-                            </div>
-                            <div class="text-slate-400 hidden md:block">➔</div>
-                            <div class="bg-emerald-50 text-emerald-800 p-3 rounded-lg border border-emerald-100 flex-1 w-full">
-                                <span class="text-xs font-bold block mb-1">【決定案（現在）】</span>
-                                <span class="font-bold text-sm">ハブダイナモ＋自転車</span>
-                                <p class="text-xs mt-1 text-slate-500">単相から三相交流への段階的アプローチ</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 記事2：プロトタイプの製作と数値測定 (最新の活動) -->
-            <article class="prose prose-slate max-w-none pt-12 border-t border-slate-200 scroll-mt-header">
-                <div class="flex items-center gap-3 mb-3 text-sm text-slate-500">
-                    <span class="bg-primary-50 text-primary-600 font-semibold px-2.5 py-0.5 rounded-full text-xs">フェーズ2: 実験・測定</span>
-                </div>
-                
-                <h2 class="text-2xl font-bold text-slate-900 mb-4">ダイモの特性調査、自転車発電実験、および木製固定台の製作</h2>
-                
-                <div class="text-slate-700 space-y-6 leading-relaxed mb-6">
-                    
-                    <!-- セクション1：ダイモの基礎調査 -->
-                    <div>
-                        <h3 class="text-lg font-bold text-slate-800 border-l-4 border-primary-600 pl-3 mb-3">1. 発電に使用するダイナモの基礎調査</h3>
-                        <p>
-                            自転車が届いた後、私たちはまず発電に使用するダイナモの調査から始めました。実習室に保管されていたダイナモと扇風機のモーターを借り、それぞれがどのような特性を持っているのかを確認しました。
-                        </p>
-                        <p class="mt-2">
-                            最初はダイナモを手で回転させながら、テスターを使用して測定を行いました。その結果、ダイナモから発生している電気が<strong>「交流」</strong>であることを確認することができました。また、回転速度によって変化はあるものの、十分に発電していることが分かり、発電装置として利用できる高い可能性があると考えました。
-                        </p>
-                    </div>
-
-                    <!-- セクション2：自転車による発電実験 -->
-                    <div>
-                        <h3 class="text-lg font-bold text-slate-800 border-l-4 border-primary-600 pl-3 mb-3">2. 自転車を利用した発電実験と驚きの測定数値</h3>
-                        <p>
-                            次に、自転車を実際に利用した発電実験を行いました。前輪を取り外して椅子の上に固定し、後輪だけがフリーで回転する状態を作りました。その後、後輪にダイナモを取り付けて実際に回転させたところ、問題なく発電できることを確認できました。
-                        </p>
-                        <p class="mt-2">
-                            手で回す実験よりも圧倒的に高い電圧が得られ、自転車の回転エネルギーを効率よく電気エネルギーへ変換できていることが実証されました。テスターで測定したところ、<strong>平均で約100V前後、条件によっては最大300V近くまで電圧が上昇する</strong>ことが分かり、回転速度によって発電電圧が極めてダイナミックに変化することを実感しました。
-                        </p>
-                    </div>
-
-                    <!-- 数値ハイライト表示 -->
-                    <div class="bg-blue-50 border border-blue-100 rounded-xl p-4 my-6 flex justify-around items-center text-center">
-                        <div>
-                            <span class="text-xs text-blue-600 font-bold block mb-1">平均発電電圧</span>
-                            <span class="text-2xl font-extrabold text-blue-900">約 100 V 前後</span>
-                        </div>
-                        <div class="h-8 w-px bg-blue-200"></div>
-                        <div>
-                            <span class="text-xs text-red-500 font-bold block mb-1">最大瞬間電圧</span>
-                            <span class="text-2xl font-extrabold text-red-600">300 V 近く</span>
-                        </div>
-                    </div>
-
-                    <!-- セクション3：オシロスコープでの観測 -->
-                    <div>
-                        <h3 class="text-lg font-bold text-slate-800 border-l-4 border-primary-600 pl-3 mb-3">3. オシロスコープを用いた波形観測とダイナモの選定</h3>
-                        <p>
-                            さらに詳しくダイナモの性能を調べるため、オシロスコープを接続して波形観測を行いました。今回使用できるダイナモは全部で4個あり、そのうち3個は同じ種類、残り1個は異なる種類のダイナモでした。
-                        </p>
-                        <p class="mt-2">
-                            それぞれのダイナモについて波形や電圧の出方を比較したところ、<strong>異なる種類のダイナモが最も安定した出力</strong>を示しました。オシロスコープに表示された波形は「角ばった山のような形」をしており、他のダイナモと比べて波形が乱れにくく、一定の出力が得られていました。また、回転も比較的軽く、少ない力でも電圧が出やすかったため、この優秀なダイナモを今後の製作でメインに採用することに決定しました。
-                        </p>
-                    </div>
-
-                    <!-- オシロスコープ波形画像 -->
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
-                        <figure class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
-                            <img src="images/IMG_2026.jpeg" alt="ハブダイナモ1の波形画像" class="no-save-img w-full h-64 object-cover">
-                            <figcaption class="px-3 py-2 text-center text-xs text-slate-500">採用したハブダイナモの波形</figcaption>
-                        </figure>
-                        <figure class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
-                            <img src="images/IMG_2027.jpeg" alt="ハブダイナモ2の波形画像" class="no-save-img w-full h-64 object-cover">
-                            <figcaption class="px-3 py-2 text-center text-xs text-slate-500">採用しなかったハブダイナモの波形</figcaption>
-                        </figure>
-                    </div>
-
-                    <!-- セクション4：安全性と固定台の製作 -->
-                    <div>
-                        <h3 class="text-lg font-bold text-slate-800 border-l-4 border-primary-600 pl-3 mb-3">4. 安全性を考慮した木製固定台の製作</h3>
-                        <p>
-                            ダイナモの選定が終わった後は、自転車本体の安全性とダイナモの固定方法について検討を重ねました。実験中に自転車が不意に動いたり、ダイナモが回転の振動でずれたりすると非常に危険であるため、しっかりとホールドできる頑丈な固定構造が必要だと考えました。
-                        </p>
-                        <p class="mt-2">
-                            そこで、<strong>木材を利用して固定用の枠組みを製作</strong>することにしました。使用する木材は強度を重視し、自転車とこぐ人の体重を安定して支えられる肉厚なものを選定しました。そして必要な位置に綿密なケガキを行い、穴を開け、ねじを通して組み立てることで固定台の製作を進めました。
-                        </p>
-                    </div>
-
-                    <!-- セクション5：今後の展望 -->
-                    <div class="bg-slate-100 p-5 rounded-xl border border-slate-200 mt-6">
-                        <h3 class="text-md font-bold text-slate-800 mb-2">🚀 今後のステップと展望</h3>
-                        <p class="text-sm text-slate-600 mb-4">
-                            ダイナモの選定と安定した駆動環境（固定台）が整ったため、次は以下の計画に沿って実装と検証を進めていきます。
-                        </p>
-                        <ul class="list-disc pl-5 space-y-2 text-sm text-slate-600">
-                            <li><strong>整流回路の設計と製作：</strong> ダイナモで発電した高電圧の交流を、実用的な直流に変換する回路を構築。</li>
-                            <li><strong>回路シミュレータでの動作確認：</strong> 安全対策として、事前にソフト上でシミュレーションを行い、安全で効率の良い抵抗値やコンデンサ容量を検討。</li>
-                            <li><strong>実用システムの完成：</strong> 自転車をこぐことで得られたクリーンな電気で、スマートフォンの充電やLED点灯などを実際に行える統合システムを完成させる。</li>
-                        </ul>
-                    </div>
-
-                </div>
-
-                <!-- 画像の添付エリア -->
-                <div class="grid grid-cols-1 gap-4 my-6">
-                    <div class="bg-white p-2 rounded-xl border border-slate-200 shadow-sm">
-                        <div class="aspect-video bg-slate-100 flex items-center justify-center text-slate-400 text-sm rounded-lg border-2 border-dashed border-slate-200">
-                            [ 組み立て中の頑丈な木製自転車固定台の写真 ]
-                        </div>
-                        <p class="text-xs text-slate-500 mt-2 text-center">木材とねじによる専用固定台の製作</p>
-                    </div>
-                </div>
-            </article>
-
+          <ol class="record-roadmap" aria-label="研究テーマの変遷">
+            <li>
+              <span>初期案</span>
+              <strong>発破器の作成</strong>
+              <p>掘り下げる検証内容が少なく断念</p>
+            </li>
+            <li>
+              <span>検討期</span>
+              <strong>発電機自体の自作</strong>
+              <p>期間と製作プロセスの複雑さから見直し</p>
+            </li>
+            <li>
+              <span>決定案</span>
+              <strong>ハブダイナモ＋自転車</strong>
+              <p>単相から三相交流への段階的アプローチ</p>
+            </li>
+          </ol>
         </div>
-    </main>
+      </section>
 
-    <script src="js/scripts.js"></script>
+      <section class="record-section" aria-labelledby="experiment-title">
+        <div class="record-section-head">
+          <span class="record-index">Phase 02</span>
+          <div>
+            <h2 id="experiment-title">ダイナモの特性調査、自転車発電実験、木製固定台の製作</h2>
+            <p>発電の可否を確認し、4個の波形を比較して採用品を選定しました。</p>
+          </div>
+        </div>
+
+        <div class="record-chapter">
+          <span class="chapter-number">01</span>
+          <div>
+            <h3>発電に使用するダイナモの基礎調査</h3>
+            <p>
+              自転車が届いた後、実習室に保管されていたダイナモと扇風機のモーターを借り、
+              それぞれがどのような特性を持っているのかを確認しました。
+            </p>
+            <p>
+              最初はダイナモを手で回転させながら、テスターを使用して測定しました。
+              その結果、ダイナモから発生している電気が<strong>交流</strong>であることを確認できました。
+              回転速度によって変化はあるものの、十分に発電していることが分かり、
+              発電装置として利用できる高い可能性があると考えました。
+            </p>
+          </div>
+        </div>
+
+        <div class="record-chapter">
+          <span class="chapter-number">02</span>
+          <div>
+            <h3>自転車を利用した発電実験と測定数値</h3>
+            <p>
+              前輪を取り外して椅子の上に固定し、後輪だけが自由に回転する状態を作りました。
+              後輪にダイナモを取り付けて実際に回転させたところ、問題なく発電できることを確認しました。
+            </p>
+            <p>
+              手で回す実験よりも圧倒的に高い電圧が得られ、自転車の回転エネルギーを
+              電気エネルギーへ変換できていることを確認しました。テスターで測定したところ、
+              <strong>平均で約100V前後、条件によっては最大300V近く</strong>まで電圧が上昇し、
+              回転速度によって発電電圧が大きく変化することを実感しました。
+            </p>
+            <div class="record-metrics" aria-label="掲載記録にある発電電圧">
+              <div class="record-metric">
+                <span>平均発電電圧</span>
+                <strong>約100<small>V前後</small></strong>
+              </div>
+              <div class="record-metric">
+                <span>最大瞬間電圧</span>
+                <strong>300<small>V近く</small></strong>
+              </div>
+            </div>
+            <div class="record-highlight">
+              <h3>測定値の扱い</h3>
+              <p>
+                この記録には回転数・負荷・電流・測定回数の具体値がないため、数値は条件間の比較には使わず、
+                当時記録した電圧の範囲として掲載しています。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="record-chapter">
+          <span class="chapter-number">03</span>
+          <div>
+            <h3>オシロスコープを用いた波形観測とダイナモの選定</h3>
+            <p>
+              使用できるダイナモは全部で4個あり、そのうち3個は同じ種類、残り1個は異なる種類でした。
+              それぞれの波形や電圧の出方を比較したところ、異なる種類のダイナモが最も安定した出力を示しました。
+            </p>
+            <p>
+              採用品の波形は「角ばった山のような形」をしており、他のダイナモと比べて乱れにくく、
+              一定の出力が得られていました。回転も比較的軽く、少ない力でも電圧が出やすかったため、
+              今後の製作でメインに採用することに決定しました。
+            </p>
+            <div class="record-gallery">
+              <figure>
+                <img
+                  src="images/IMG_2026.jpeg"
+                  width="1143"
+                  height="630"
+                  loading="lazy"
+                  decoding="async"
+                  alt="採用したハブダイナモのオシロスコープ波形。山と谷が明瞭な周期波形"
+                >
+                <figcaption>採用したハブダイナモの波形</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="images/IMG_2027.jpeg"
+                  width="920"
+                  height="511"
+                  loading="lazy"
+                  decoding="async"
+                  alt="採用しなかったハブダイナモのオシロスコープ波形。不均一な変化が見られる"
+                >
+                <figcaption>採用しなかったハブダイナモの波形</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="record-chapter">
+          <span class="chapter-number">04</span>
+          <div>
+            <h3>安全性を考慮した木製固定台の製作</h3>
+            <p>
+              実験中に自転車が不意に動いたり、ダイナモが回転の振動でずれたりすると危険なため、
+              しっかりと保持できる頑丈な固定構造が必要だと考えました。
+            </p>
+            <p>
+              木材を利用して固定用の枠組みを製作しました。自転車とこぐ人の体重を安定して支えられる
+              肉厚な木材を選び、必要な位置に綿密なケガキを行い、穴を開け、ねじを通して組み立てました。
+            </p>
+            <div class="record-placeholder" role="note">木材とねじによる専用固定台の組み立て写真は現在未掲載です。</div>
+          </div>
+        </div>
+
+        <div class="record-note">
+          <h3>今後のステップと展望</h3>
+          <ul class="record-list">
+            <li><strong>整流回路の設計と製作：</strong> ダイナモで発電した交流を、実用的な直流へ変換する回路を構築。</li>
+            <li><strong>回路シミュレータでの動作確認：</strong> 安全で効率のよい抵抗値やコンデンサ容量を事前に検討。</li>
+            <li><strong>実用システムの完成：</strong> 自転車で得た電気によるスマートフォン充電やLED点灯を目指す。</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="record-actions" aria-label="活動記録間の移動">
+        <a href="index.html"><span aria-hidden="true">←</span> 研究トップへ</a>
+        <a href="proto6-7.html">プロトタイプ開発の記録へ <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-inner footer-inner">
+      <div>
+        <strong>課題研究 活動記録</strong>
+        <p>千葉県立市川工業高等学校 電気科3年A組2班</p>
+      </div>
+      <p>© 2026 市川工業 E3A2班</p>
+    </div>
+  </footer>
 </body>
 </html>
