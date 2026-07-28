@@ -1,0 +1,11 @@
+{
+  "name": "ichiko-bicycle-power-research",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check js/scripts.js && node scripts/check-links.mjs"
+  }
+}
+
