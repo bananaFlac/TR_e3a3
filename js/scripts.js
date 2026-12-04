@@ -134,6 +134,27 @@
     sections.forEach((section) => observer.observe(section));
   }
 
+  function initWaveformComparisons() {
+    const comparisons = document.querySelectorAll("[data-waveform-comparison]");
+    comparisons.forEach((comparison) => {
+      const range = comparison.querySelector(
+        "[data-waveform-comparison-range]"
+      );
+      const stage = comparison.querySelector(".record-comparison-stage");
+      if (!(range instanceof HTMLInputElement) || !stage) return;
+
+      const updateComparison = () => {
+        const position = Number(range.value);
+        stage.style.setProperty("--comparison-position", `${position}%`);
+        range.setAttribute("aria-valuetext", `採用した波形を${position}%表示`);
+      };
+
+      range.addEventListener("input", updateComparison);
+      range.disabled = false;
+      updateComparison();
+    });
+  }
+
   menuButton?.addEventListener("click", toggleMenu);
   document.addEventListener("keydown", handleMenuKeys);
 
@@ -172,4 +193,5 @@
   window.addEventListener("scroll", updateScrolledState, { passive: true });
   updateScrolledState();
   initSectionNavigation();
+  initWaveformComparisons();
 })();

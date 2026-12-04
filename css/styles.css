@@ -2410,6 +2410,113 @@ a {
   font-size: 0.76rem;
 }
 
+.record-comparison {
+  margin: 2.25rem 0;
+}
+
+.record-comparison-stage {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: #e8eef3;
+  --comparison-position: 50%;
+}
+
+.record-comparison-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.record-comparison-overlay {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  clip-path: inset(0 calc(100% - var(--comparison-position)) 0 0);
+}
+
+.record-comparison-label {
+  position: absolute;
+  top: 0.75rem;
+  z-index: 1;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-sm);
+  background: rgba(12, 29, 45, 0.82);
+  color: #fff;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.record-comparison-label-after {
+  right: 0.75rem;
+}
+
+.record-comparison-label-before {
+  left: 0.75rem;
+}
+
+.record-comparison-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--comparison-position);
+  width: 2px;
+  background: #fff;
+  box-shadow: 0 0 4px rgba(12, 29, 45, 0.55);
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.record-comparison-divider::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: var(--color-blue-dark);
+  color: #fff;
+  content: "↔";
+  font-size: 1.25rem;
+  place-items: center;
+  transform: translate(-50%, -50%);
+}
+
+.record-comparison-control {
+  display: grid;
+  margin-top: 0.85rem;
+  gap: 0.25rem;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+}
+
+.record-comparison-control input {
+  width: 100%;
+  min-height: 2.75rem;
+  margin: 0;
+  accent-color: var(--color-blue);
+  cursor: ew-resize;
+}
+
+.record-comparison-control input:focus-visible {
+  outline-offset: 0;
+}
+
+.record-comparison-control input:disabled {
+  cursor: not-allowed;
+}
+
+.record-comparison figcaption {
+  margin-top: 0.35rem;
+  color: var(--color-subtle);
+  font-size: 0.76rem;
+  text-align: center;
+}
+
 .record-roadmap {
   display: grid;
   margin-block: 2.5rem;

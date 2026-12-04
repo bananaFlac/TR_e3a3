@@ -6,7 +6,8 @@
   <meta name="theme-color" content="#f7f9fc">
   <title>企画検討・活動記録 | 市川工業 E3A2班</title>
   <meta name="description" content="発破器案から自転車とハブダイナモによる交流発電研究へ至った企画検討と、ダイナモ選定・自転車発電実験・固定台製作の記録です。">
-  <link rel="stylesheet" href="css/styles.css?v=20260728">
+  <link rel="stylesheet" href="css/styles.css?v=20261204">
+  <script src="js/scripts.js?v=20261204" defer></script>
 </head>
 <body class="record-page">
   <a class="skip-link" href="#record-content">本文へ移動</a>
@@ -214,30 +215,50 @@
               一定の出力が得られていました。回転も比較的軽く、少ない力でも電圧が出やすかったため、
               今後の製作でメインに採用することに決定しました。
             </p>
-            <div class="record-gallery">
-              <figure>
+            <figure class="record-comparison" data-waveform-comparison>
+              <div class="record-comparison-stage">
                 <img
-                  src="images/IMG_2026.jpeg"
-                  width="1143"
-                  height="630"
-                  loading="lazy"
-                  decoding="async"
-                  alt="採用したハブダイナモのオシロスコープ波形。山と谷が明瞭な周期波形"
-                >
-                <figcaption>採用したハブダイナモの波形</figcaption>
-              </figure>
-              <figure>
-                <img
+                  class="record-comparison-image"
                   src="images/IMG_2027.jpeg"
-                  width="920"
-                  height="511"
+                  width="894"
+                  height="696"
                   loading="lazy"
                   decoding="async"
                   alt="採用しなかったハブダイナモのオシロスコープ波形。不均一な変化が見られる"
                 >
-                <figcaption>採用しなかったハブダイナモの波形</figcaption>
-              </figure>
-            </div>
+                <span
+                  class="record-comparison-label record-comparison-label-after"
+                  aria-hidden="true"
+                >採用しなかった波形</span>
+                <div class="record-comparison-overlay" aria-hidden="true">
+                  <img
+                    class="record-comparison-image"
+                    src="images/IMG_2026.jpeg"
+                    width="1143"
+                    height="630"
+                    loading="lazy"
+                    decoding="async"
+                    alt=""
+                  >
+                  <span class="record-comparison-label record-comparison-label-before">採用した波形</span>
+                </div>
+                <span class="record-comparison-divider" aria-hidden="true"></span>
+              </div>
+              <label class="record-comparison-control">
+                <span>左右に動かして波形を比較</span>
+                <input
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  disabled
+                  aria-label="採用した波形の表示範囲"
+                  aria-valuetext="採用した波形を50%表示"
+                  data-waveform-comparison-range
+                >
+              </label>
+              <figcaption>採用品と不採用品の波形をスライダーで比較できます。</figcaption>
+            </figure>
           </div>
         </div>
 
