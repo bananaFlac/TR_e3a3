@@ -2327,6 +2327,15 @@ a {
   background: #eaf5f7;
 }
 
+.record-note-plain {
+  border-color: var(--color-line);
+  background: var(--color-surface);
+}
+
+.record-note-plain p {
+  color: var(--color-muted);
+}
+
 .record-highlight {
   border-color: #d8b852;
   background: var(--color-warning-bg);
